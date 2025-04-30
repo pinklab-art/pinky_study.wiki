@@ -1,2 +1,4 @@
 # Pinky 커리큘럼
-test!!
+
+![](image.png)
+
