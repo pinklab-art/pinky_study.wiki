@@ -9,7 +9,9 @@
 
 <img width="565" alt="image" src="https://github.com/user-attachments/assets/83937338-569e-4a1d-aaa6-bc51077ef766" />
 
+
 <br>
+
 
 # Pinky 커리큘럼 목차
 
