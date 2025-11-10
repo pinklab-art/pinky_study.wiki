@@ -1,19 +1,15 @@
-# Pinky 소개
-<img width="565" alt="image" src="https://github.com/user-attachments/assets/af096eca-72e7-44eb-bf01-5b22cb47f1a7" />
+# Pinky Pro 소개
 
-<br>
+<img width="540" height="620" alt="그림1" src="https://github.com/user-attachments/assets/9820a71e-28b9-4671-882f-357c8ddecaca" />
 
-<img width="595" alt="image" src="https://github.com/user-attachments/assets/b0c3b3e6-f4cf-4531-afe9-9b3515cc3928" />
-
-<br>
-
-<img width="565" alt="image" src="https://github.com/user-attachments/assets/83937338-569e-4a1d-aaa6-bc51077ef766" />
 
 
 <br>
+<br>
 
 
-# Pinky 커리큘럼 목차
+
+# Pinky Pro 커리큘럼 목차
 
 0. 초기 설정
 > 0. 개봉기
@@ -24,7 +20,7 @@
 
 <br>
 
-1. Pinky Blue 커리큘럼(violet, deeppinky에서도 사용 가능)
+1. Pinky Pro 커리큘럼
 > 1. part 1
 > > 센서 다루기
 > > > 1. 부저
