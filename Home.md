@@ -19,7 +19,17 @@
 
 <br>
 
-## 1. Pinky Pro 커리큘럼
+## 1. Python 기초 문법
+> 0. 기본문법과 첫 코드 작성
+> 1. 자료형과 변수
+> 2. 리스트와 기본 사용법
+> 3. 조건문과 비교연산자
+> 4. 반복문
+> 5. 함수
+
+<br>
+
+## 2. Pinky Pro 커리큘럼
 > 1. part 1
 > > 센서 다루기
 > > > 1. 부저
@@ -42,7 +52,7 @@
 
 <br>
 
-## 2. Pinky Blue 커리큘럼
+## 3. Pinky Blue 커리큘럼
 > 1. part 1
 > > 센서 다루기
 > > > 1. 부저
@@ -65,6 +75,6 @@
 
 <br>
 
-## 3. Pinky Violet 커리큘럼
+## 4. Pinky Violet 커리큘럼
 
 [커리큘럼 바로가기](https://drive.google.com/drive/folders/1Vf9vZmi-cdlXRnC8A1uyDQW-0KX7gfHA?usp=sharing)
