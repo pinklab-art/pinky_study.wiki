@@ -1,9 +1,3 @@
-# 💡 Pinky 전용 ChatGPT에게 물어봐주세요~
-- [Pinky 전용 ChatGPT 링크](https://chatgpt.com/g/g-69141c60b0908191975d16ce2421b768-pinky-assistants)
-
-<br>
-<br>
-
 # Pinky Pro 소개
 
 <img width="971" height="698" alt="image" src="https://github.com/user-attachments/assets/041ab0f0-545a-4c37-a9d7-4ae0c5d9f57c" />
